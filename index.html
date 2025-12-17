@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVASCRIPT Lesson</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+  <h1 class="heading">Hello Students</h1>
+<hr>
+
+    <h2 class="heading" id="username">Hello Students!</h2>
+    <button id="btnClick">Change Text</button>
+<hr>
+
+    <h2 class="backcol" id="bkcol">Activity 2: Change Backgorund Color</h2>
+    <button id="backcol">Change Background</button>
+<hr>
+
+    <h2><div class="main" id="main">Activity 3: This is some information.</div></h2>
+    <button onclick="hideshow()" id="info">Show/Hide Text</button>
+<hr>
+
+    <h2>Activity 4: Change Multiple Headings</h2>
+    <h3 class="head" id="head1">Heading 1</h3>
+    <h3 class="head" id="head2">Heading 2</h3>
+    <button id="act4">Change Heading Colors</button>
+<hr>
+    
+    <h2>Activity 5: Simple Counter</h2>
+    <label id="countLabel">0</label><br>
+    <button id="decrease">Decrease</button>
+    <button id="increase">Increase</button>
+<hr>
+
+    <h2>Challenging Activity: Mini Quiz</h2>
+
+    <div class="question">
+        <p>What is the capital of France?</<p> <br>
+        <button class="option-btn"
+    onclick="checkAnswer(this, true)">Paris</button>
+        <button class="option-btn"
+    onclick="checkAnswer(this, false)">London</button>
+        <button class="option-btn"
+    onclick="checkAnswer(this, false)">Rome</button>
+</div>
+
+<div id="score">Score: 0</div>
+<hr>
+
+
+
+
+
+
+    <script src="./scripts/main.js"></script>
+</body>
+</html>
